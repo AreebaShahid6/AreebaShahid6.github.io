@@ -74,7 +74,7 @@ const PROJECTS = [
   { t:"PitchIQ", s:"Football Match Analytics", cat:"Sports", lbl:"player 0.96",
     d:"Detects and tracks players and the ball through a football match for team and player analytics.",
     tech:["YOLO","Tracking","OpenCV"],
-    video:"videos/football.mp4", github:"", post:"" },
+    video:"videos/football-v2.mp4", github:"", post:"" },
   { t:"EggTrack", s:"Conveyor Egg Counter", cat:"Workplace & Industry", lbl:"egg 0.97",
     d:"Counts eggs moving on a conveyor through a counting zone with a detector I trained myself.",
     tech:["YOLO26 (custom)","BoT-SORT","Zone counting"],
