@@ -1,4 +1,4 @@
-# Compresses any big videos, then uploads all changes to your live portfolio.
+# Compresses big videos, forces browsers to load the newest files, then uploads everything.
 # Run:  powershell -ExecutionPolicy Bypass -File publish.ps1
 
 param([string]$Message = "Update portfolio")
@@ -14,6 +14,13 @@ if (Get-Command ffmpeg -ErrorAction SilentlyContinue) {
     if (Test-Path $tmp) { Move-Item -Force $tmp $_.FullName }
   }
 }
+
+# new version stamp so every visitor gets the latest code (no old cached copy)
+$stamp = Get-Date -Format "yyyyMMddHHmmss"
+$file = Join-Path $PSScriptRoot "index.html"
+$html = [IO.File]::ReadAllText($file, [Text.Encoding]::UTF8)
+$html = [regex]::Replace($html, '(style\.css|projects\.js|script\.js)(\?v=\d+)?"', ('$1?v=' + $stamp + '"'))
+[IO.File]::WriteAllText($file, $html, (New-Object Text.UTF8Encoding $false))
 
 git add -A
 git commit -m "$Message"
