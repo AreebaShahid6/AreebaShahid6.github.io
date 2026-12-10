@@ -79,6 +79,7 @@ nav .in{display:flex;align-items:center;gap:18px;padding:10px max(4vw,16px);max-
 .typed{font:600 16px "Chakra Petch",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--grn);min-height:1.5em;margin-bottom:24px}
 .typed::before{content:"> ";color:var(--mute)}
 .typed::after{content:"_";animation:pulse 1s steps(1) infinite;margin-left:2px}
+@keyframes pulse{50%{opacity:.3}}
 .hero .ctas{margin-bottom:30px}
 .feats{display:grid;gap:14px}
 .feat{display:flex;gap:14px;align-items:center}
@@ -91,7 +92,6 @@ nav .in{display:flex;align-items:center;gap:18px;padding:10px max(4vw,16px);max-
 .hstats div:last-child{border-right:0}
 .hstats b{display:block;font:700 clamp(28px,3vw,40px) "Chakra Petch",sans-serif;color:var(--grn);text-shadow:0 0 14px rgba(77,255,145,.4);line-height:1.1}
 .hstats span{font:600 12px "Chakra Petch",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-
 
 /* about */
 .about{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:start}
@@ -124,7 +124,6 @@ nav .in{display:flex;align-items:center;gap:18px;padding:10px max(4vw,16px);max-
 .edu svg{flex:none;width:40px;height:40px;color:var(--grn)}
 .edu h3{font-size:19px;margin-bottom:2px}
 .edu span{color:var(--mute);font-size:15px}
-
 
 /* experience */
 .alt{background:linear-gradient(180deg,#0b0a0e,#07070a)}
@@ -178,6 +177,8 @@ nav .in{display:flex;align-items:center;gap:18px;padding:10px max(4vw,16px);max-
 .media video{transition:transform .6s,filter .3s;filter:saturate(.9)}
 .card:hover .media video{transform:scale(1.05);filter:saturate(1.15)}
 .media .lbl{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;font:700 11px "Chakra Petch",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;pointer-events:none;white-space:nowrap;z-index:2}
+.media .li{position:absolute;right:10px;top:10px;z-index:2;background:#0a66c2;color:#fff;font:700 11px 'Chakra Petch',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;pointer-events:none;white-space:nowrap}
+a.media{text-decoration:none}
 .media .play{position:absolute;inset:0;margin:auto;width:58px;height:58px;display:grid;place-items:center;background:rgba(7,7,10,.6);border:2px solid var(--red);transform:rotate(45deg) scale(.7);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none;z-index:2}
 .media .play svg{width:20px;height:20px;fill:#fff;transform:rotate(-45deg);margin-left:3px}
 .card:hover .play{opacity:1;transform:rotate(45deg) scale(1)}
