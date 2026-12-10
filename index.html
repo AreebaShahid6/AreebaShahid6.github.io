@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Areeba Shahid portfolio</title>
+<meta name="claude:search" content="A game-UI style personal portfolio for a computer vision engineer. It opens on a cinematic animated scene where an AI camera detects, tracks and counts walking people, then a quest-log of experience, current research and filterable project cards whose demo videos open in a large player. Dark black design with crimson and neon green accents, light beams, glitch title, boot screen and scanlines. Also known as a cyberpunk developer portfolio or online CV.">
+<meta name="description" content="Areeba Shahid, Computer Vision Engineer: real-time detection, tracking and counting systems with YOLO.">
+<meta name="theme-color" content="#07070a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><div class="in">
+  <a class="mark" href="#top"><i></i>Areeba Shahid</a>
+  <div class="navl">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#projects" class="keep">Projects</a><a href="#contact" class="hire">Hire me</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+ <canvas id="scene" aria-hidden="true"></canvas>
+ <div class="veil"></div>
+ <div class="hud2">
+  <span><i></i>CAM 01 · LIVE</span>
+  <span>IN <b id="cin">0</b> · OUT <b id="cout">0</b></span>
+  <span>ZONE <b id="zst">CLEAR</b></span>
+  <span id="clock">PKT --:--:--</span>
+ </div>
+
+ <div class="wrap hin band" style="padding-block:0">
+  <div class="htxt">
+   <span class="eyebrow">Computer Vision Engineer</span>
+   <h1 class="glitch" data-text="Areeba&#10;Shahid">Areeba <span class="r">Shahid</span></h1>
+   <p class="hl">I make cameras <span>see, track and count</span> the real world.</p>
+   <p class="sum">Real-time AI for the CCTV you already have: people and vehicle counting, safety-zone alerts, working-time tracking and live dashboards, built on YOLO and tested on real footage.</p>
+   <div class="typed" id="typed">Object detection</div>
+   <div class="ctas">
+    <a class="btn red" href="#projects">View my projects</a>
+    <a class="btn" data-k="cv" href="#">Download CV</a>
+    <a class="btn" href="#contact">Hire me</a>
+   </div>
+   <div class="feats">
+    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="3"/></svg></i><div><b>Detection &amp; tracking</b><span>Custom YOLO models with BoT-SORT for stable IDs</span></div></div>
+    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg></i><div><b>Real-time alerts</b><span>Danger zones, falls, intruders and missed steps</span></div></div>
+    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i><div><b>Analytics dashboards</b><span>Counts, dwell time, heatmaps and reports</span></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="wrap hstats">
+  <div><b data-count="30" data-suf="+">30+</b><span>Projects shipped</span></div>
+  <div><b data-count="18">18</b><span>Demo videos</span></div>
+  <div><b data-count="3">3</b><span>Industry roles</span></div>
+  <div><b data-count="3">3</b><span>Countries worked with</span></div>
+ </div>
+</header>
+
+<section class="band" id="about"><div class="wrap">
+ <div class="sec-h rv"><h2>About <span>me</span></h2><span class="hud-l">// Player profile</span></div>
+ <div class="about">
+  <aside class="pcard br rv">
+   <div class="ava" id="avatar">AS</div>
+   <div class="fld"><span class="hud-l">Name</span><b>Areeba Shahid</b></div>
+   <div class="fld"><span class="hud-l">Class</span><b>Computer Vision Engineer</b></div>
+   <div class="fld"><span class="hud-l">Guild</span><b>Youreye AI · Türkiye</b></div>
+   <div class="fld"><span class="hud-l">Base</span><b>Pakistan · UTC+5</b></div>
+   <div class="fld"><span class="hud-l">Status</span><div class="avail">OPEN FOR HIRE <span>◉</span></div></div>
+   <div class="soc">
+    <a data-k="linkedin" href="#">LinkedIn <span>↗</span></a>
+    <a data-k="github" href="#">GitHub <span>↗</span></a>
+    <a data-k="kaggle" href="#">Kaggle <span>↗</span></a>
+    <a data-k="cv" href="#">Download CV <span>↓</span></a>
+   </div>
+  </aside>
+
+  <div class="bio rv">
+   <p class="lead">I turn ordinary camera footage into <span>decisions a business can act on.</span></p>
+   <p>I'm a computer vision engineer from Pakistan. I build systems that detect, track and count people, vehicles, animals and products in real time, then wrap them in the alerts and dashboards a team can use from day one.</p>
+   <p>I've shipped more than 30 vision projects: escalator and door counters for retail, forklift safety zones and working-time trackers for industry, livestock counters for farms, fall alerts for hospitals and analytics for sports. I own the whole pipeline, from collecting and labelling data in Roboflow and training YOLO models on Kaggle, to tuning BoT-SORT for stable IDs and making everything run smoothly on a normal CPU.</p>
+   <p>Today I build CCTV analytics with Youreye AI Technologies in Türkiye, after internships at VisShop AI in Tunisia and Systems Limited in Pakistan. I'm open to remote roles and freelance work in computer vision, AI engineering, QA and data analysis.</p>
+
+   <div class="do">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><rect x="8" y="8" width="8" height="8"/></svg><b>Detect</b><span>Custom-trained YOLO models for the exact objects a client cares about.</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 17c4-1 3-8 10-10" stroke-dasharray="3 3"/></svg><b>Track</b><span>Stable IDs, counting lines, zones and dwell time across crowded scenes.</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14"/><path d="M7 14l3-3 3 2 4-5M8 21h8"/></svg><b>Analyze</b><span>Alerts, heatmaps and dashboards that turn video into numbers.</span></div>
+   </div>
+
+   <div class="skills">
+    <div><h3>Computer vision</h3><div class="tags"><span class="tag">YOLOv8 · YOLO11 · YOLO26</span><span class="tag">Object detection</span><span class="tag">Segmentation</span><span class="tag">Pose estimation</span><span class="tag">BoT-SORT tracking</span><span class="tag">Action recognition</span><span class="tag">InsightFace</span><span class="tag">MediaPipe</span></div></div>
+    <div><h3>Engineering</h3><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">PyTorch</span><span class="tag">RTSP / CCTV streams</span><span class="tag">Real-time dashboards</span><span class="tag">Git &amp; GitHub</span></div></div>
+    <div><h3>Data &amp; training</h3><div class="tags"><span class="tag">Roboflow labelling</span><span class="tag">Kaggle GPU training</span><span class="tag">Dataset curation</span><span class="tag">Pandas</span><span class="tag">Model evaluation</span></div></div>
+    <div><h3>Side skills</h3><div class="tags"><span class="tag">Software QA &amp; testing</span><span class="tag">Data analysis</span><span class="tag">Client proposals</span></div></div>
+   </div>
+
+   <div class="edu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>
+    <div><h3>BS Computer Science</h3><span>University of Engineering &amp; Technology (UET) Taxila · 2022 – 2026</span></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- ===================== EXPERIENCE: edit titles, dates and bullets here ===================== -->
+<section class="band alt" id="experience"><div class="wrap">
+ <div class="sec-h rv"><h2>Experience <span>log</span></h2><p>Three roles across Pakistan, Tunisia and Türkiye, all hands-on with production video analytics.</p></div>
+ <ol class="tl">
+  <li class="job now rv">
+   <div class="when"><b>Oct 2026 – Present</b><span>Ankara, Türkiye · Remote</span><span class="pill">Active quest</span></div>
+   <div>
+    <h3>Computer Vision Engineer</h3>
+    <div class="at">Youreye AI Technologies</div>
+    <ul>
+     <li>Build CCTV analytics pipelines with YOLO26 and BoT-SORT: people counting, zone monitoring and working-time detection.</li>
+     <li>Train custom detectors on client footage and tune tracking for stable IDs in crowded scenes.</li>
+     <li>Deliver demos and deployments for clients as part of a distributed team.</li>
+    </ul>
+   </div>
+  </li>
+  <li class="job rv">
+   <div class="when"><b>Sep 2026 – Nov 2026</b><span>Tunisia · Remote</span></div>
+   <div>
+    <h3>AI / Computer Vision Intern</h3>
+    <div class="at">VisShop AI</div>
+    <ul>
+     <li>Worked on retail video analytics, including action recognition to reduce false alarms in shoplifting detection.</li>
+     <li>Researched and prepared datasets with strict separation of training and unseen test videos.</li>
+     <li>Reported progress and results to the supervising team every week.</li>
+    </ul>
+   </div>
+  </li>
+  <li class="job rv">
+   <div class="when"><b>2025</b><span>Pakistan</span></div>
+   <div>
+    <h3>Intern</h3>
+    <div class="at">Systems Limited</div>
+    <ul>
+     <li>Internship at one of Pakistan's largest IT services companies.</li>
+     <li>Gained experience with professional software workflows, teamwork and delivery.</li>
+    </ul>
+   </div>
+  </li>
+ </ol>
+</div></section>
+
+<!-- ===================== RESEARCH: edit the paper title and text here ===================== -->
+<section class="band" id="research"><div class="wrap">
+ <div class="sec-h rv"><h2>Current <span>research</span></h2><span class="hud-l">// Main quest</span></div>
+ <div class="rs">
+  <div class="steps rv">
+   <p style="color:var(--mute);font-size:17px">Why do shoplifting detectors raise so many false alarms in real stores, and can fine-grained action recognition fix it?</p>
+   <div class="step"><i><em>A</em></i><div><b>The problem</b><span>Models trained on generic crime datasets such as UCF-Crime transfer poorly to real shops and flag normal behaviour as theft.</span></div></div>
+   <div class="step"><i><em>B</em></i><div><b>The approach</b><span>Recognise everyday actions, like taking a phone out of a pocket or putting it back, so they are not mistaken for hiding an item.</span></div></div>
+   <div class="step"><i><em>C</em></i><div><b>Honest evaluation</b><span>Training and test videos come from different shops and are never mixed, so the false-positive rate reflects real deployment.</span></div></div>
+  </div>
+  <article class="paper br rv">
+   <span class="stt">In progress · 2026</span>
+   <h3>Reducing False Alarms in Retail Shoplifting Detection with Fine-Grained Action Recognition</h3>
+   <p class="au">Areeba Shahid</p>
+   <p>Retail theft detection systems often fail in deployment because they confuse normal customer actions with suspicious ones. This work adds an action-recognition stage on top of person detection and tracking that separates harmless hand-to-pocket actions from concealment, and tests it on completely unseen store footage to report a realistic false-alarm rate.</p>
+   <div class="xp"><div class="hud-l"><span>Quest progress</span><span>Writing</span></div><div class="bar"><i></i></div></div>
+   <div class="kw"><span class="tag">Action recognition</span><span class="tag">Retail security</span><span class="tag">False-positive reduction</span><span class="tag">YOLO + tracking</span></div>
+   <div class="ctas">
+    <a class="btn red" data-k="paper" href="#">Read the paper</a>
+    <a class="btn" data-k="paperCode" href="#">Code</a>
+   </div>
+  </article>
+ </div>
+</div></section>
+
+<section class="band alt" id="projects"><div class="wrap">
+ <div class="sec-h rv"><h2>Project <span>inventory</span></h2><p>A selection from 30+ computer vision systems, each running end to end on real video. Hover to preview, click to watch it large.</p></div>
+ <div class="chips" id="chips" role="toolbar" aria-label="Filter projects"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<dialog id="dlg">
+ <video id="dlgVid" controls playsinline></video>
+ <div class="dlg"><div><h3 id="dlgT"></h3><p id="dlgD"></p></div><button class="x" id="dlgX" type="button" aria-label="Close">×</button></div>
+</dialog>
+
+<section class="band ct" id="contact"><div class="wrap ctg">
+ <div class="rv">
+  <span class="hud-l">// Open connection</span>
+  <h2 style="margin-top:10px">Let's build something <span>that sees.</span></h2>
+  <p class="lede">I'm looking for remote roles and freelance projects in computer vision and AI. If you need detection, tracking or video analytics that works on real footage, send a message.</p>
+  <a class="big-mail" id="mail" href="#"></a>
+  <button class="btn" id="copy" type="button">Copy email</button><span id="copied"></span>
+ </div>
+ <div class="cl rv">
+  <a data-k="linkedin" href="#">LinkedIn<span>areeba-shahid</span></a>
+  <a data-k="github" href="#">GitHub<span>AreebaShahid6</span></a>
+  <a data-k="kaggle" href="#">Kaggle<span>Notebooks &amp; models</span></a>
+  <a data-k="cv" href="#">CV<span>Download PDF</span></a>
+ </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Areeba Shahid</span><span>Computer Vision Engineer · Pakistan</span></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
