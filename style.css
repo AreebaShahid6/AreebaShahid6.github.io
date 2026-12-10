@@ -177,7 +177,11 @@ nav .in{display:flex;align-items:center;gap:18px;padding:10px max(4vw,16px);max-
 .media video{transition:transform .6s,filter .3s;filter:saturate(.9)}
 .card:hover .media video{transform:scale(1.05);filter:saturate(1.15)}
 .media .lbl{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;font:700 11px "Chakra Petch",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;pointer-events:none;white-space:nowrap;z-index:2}
-.media .li{position:absolute;right:10px;top:10px;z-index:2;background:#0a66c2;color:#fff;font:700 11px 'Chakra Petch',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;pointer-events:none;white-space:nowrap}
+.mw{position:relative}
+.li{position:absolute;right:10px;top:10px;z-index:3;display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 4px;background:rgba(7,7,10,.82);border:1px solid var(--red);color:#fff;font:700 11px "Chakra Petch",sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap;backdrop-filter:blur(4px);transition:background .2s,box-shadow .2s}
+.li b{display:grid;place-items:center;width:18px;height:18px;background:var(--red);color:#fff;font:700 12px Inter,sans-serif;letter-spacing:0;text-transform:none}
+.li:hover{background:var(--red);box-shadow:0 0 18px rgba(255,46,77,.5)}
+.li:hover b{background:#fff;color:var(--red)}
 a.media{text-decoration:none}
 .media .play{position:absolute;inset:0;margin:auto;width:58px;height:58px;display:grid;place-items:center;background:rgba(7,7,10,.6);border:2px solid var(--red);transform:rotate(45deg) scale(.7);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none;z-index:2}
 .media .play svg{width:20px;height:20px;fill:#fff;transform:rotate(-45deg);margin-left:3px}
@@ -192,7 +196,7 @@ a.media{text-decoration:none}
 .links{display:flex;gap:18px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
 .links a{font:600 13px "Chakra Petch",sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--red)}
 .links a:hover{color:#fff}
-@media(min-width:1000px){.card.big{grid-column:1/-1;flex-direction:row}.card.big .media{width:62%;flex:none}.card.big .bd{padding:32px 34px;justify-content:center}.card.big h3{font-size:40px}.card.big p{font-size:17px}}
+@media(min-width:1000px){.card.big{grid-column:1/-1;flex-direction:row}.card.big .mw{width:62%;flex:none}.card.big .bd{padding:32px 34px;justify-content:center}.card.big h3{font-size:40px}.card.big p{font-size:17px}}
 
 dialog{border:1px solid var(--red);padding:0;background:var(--panel);color:var(--ink);width:min(1100px,94vw);max-height:92vh;overflow:auto;box-shadow:0 0 60px rgba(255,46,77,.3)}
 dialog::backdrop{background:rgba(3,3,5,.88);backdrop-filter:blur(4px)}

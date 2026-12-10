@@ -326,7 +326,7 @@ const media = (p, i) => {
   if (id) return '<div class="media">' + drawing(p, i) + '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '" title="' + esc(p.t) + '" loading="lazy" allowfullscreen></iframe></div>';
   const vid = isFile(p.video) ? '<video data-src="' + esc(p.video) + '" muted loop playsinline preload="none"></video>' : '';
   if (!vid && p.post) return '<a class="media" href="' + esc(p.post) + '" target="_blank" rel="noopener" aria-label="Watch ' + esc(p.t) + ' on LinkedIn">' + drawing(p, i) +
-    '<span class="lbl">' + esc(p.lbl) + '</span><span class="li">Watch on LinkedIn ↗</span><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></a>';
+    '<span class="lbl">' + esc(p.lbl) + '</span><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></a>';
   return '<button class="media" type="button" data-i="' + i + '" aria-label="Watch ' + esc(p.t) + ' demo">' + drawing(p, i) + vid +
     '<span class="lbl">' + esc(p.lbl) + '</span>' +
     (vid ? '<span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>' : '') + '</button>';
@@ -354,7 +354,7 @@ const draw = () => {
   }).join("");
   player.disconnect();
   grid.innerHTML = PROJECTS.map((p, i) => ({ p, i })).filter(o => cur === "All" || o.p.cat === cur).map(({ p, i }) =>
-    '<article class="card rv' + (p.big && cur === "All" ? ' big' : '') + '">' + media(p, i) + '<div class="bd">' +
+    '<article class="card rv' + (p.big && cur === "All" ? ' big' : '') + '"><div class="mw">' + media(p, i) + (p.post ? '<a class="li" href="' + esc(p.post) + '" target="_blank" rel="noopener"><b>in</b>Watch on LinkedIn ↗</a>' : '') + '</div><div class="bd">' +
     '<span class="cat">' + esc(p.cat) + '</span><h3>' + esc(p.t) + '<small>' + esc(p.s) + '</small></h3><p>' + esc(p.d) + '</p>' +
     '<div class="tags">' + p.tech.map(t => '<span class="tag">' + esc(t) + '</span>').join("") + '</div>' +
     '<div class="links">' +
